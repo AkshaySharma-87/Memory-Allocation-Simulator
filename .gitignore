@@ -1,0 +1,14 @@
+# executables
+*.exe
+*.out
+*.o
+
+# build artifacts
+memory_simulator
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
